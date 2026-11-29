@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Bruno Elite Binary Trading — trading education, structured lessons and responsible practice.">
+  <title>Bruno Elite Binary Trading</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#home" aria-label="Bruno Elite Binary Trading home"><span class="crown">♛</span><span>BRUNO ELITE <b>BINARY TRADING</b></span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+  <nav id="nav">
+    <a href="#home">Home</a><a href="#courses">Courses</a><a href="#signals">Signals</a><a href="#membership">Membership</a>
+    <button class="nav-login" data-open="login">Member login</button>
+  </nav>
+</header>
+
+<main>
+<section class="hero section" id="home">
+  <p class="eyebrow">TRADING EDUCATION · MEMBER COMMUNITY</p>
+  <h1>Learn the market.<br><span>Trade with discipline.</span></h1>
+  <p class="lead">Welcome to Bruno Elite Binary Trading — a learning platform for market education, structured lessons and responsible trading practice.</p>
+  <div class="actions"><a class="button primary" href="#membership">Explore membership</a><a class="button" href="#courses">View the academy</a></div>
+  <div class="steps">
+    <article><strong>01</strong><span>Learn the basics</span></article>
+    <article><strong>02</strong><span>Practise safely</span></article>
+    <article><strong>03</strong><span>Manage risk</span></article>
+  </div>
+  <div class="standard panel">
+    <p class="eyebrow">THE ELITE STANDARD</p>
+    <h2>Discipline · Strategy · Patience</h2>
+    <p>A focused learning environment built around knowledge, risk awareness and consistent practice — not promises of profit.</p>
+    <div class="notice">Trading binary options and other leveraged or short-term products carries a high risk of loss. Never trade money you cannot afford to lose. Lessons on this site are educational and are not financial advice.</div>
+  </div>
+</section>
+
+<section class="section" id="courses">
+  <div class="section-heading"><div><p class="eyebrow">THE ACADEMY</p><h2>Premium training courses</h2></div><span class="tag">MEMBERS ONLY</span></div>
+  <div class="course-grid">
+    <article class="course panel"><span class="tag">FOUNDATION</span><div class="lock">🔒</div><h3>Binary Trading Fundamentals</h3><p>Market basics, terminology, platform mechanics and how to practise on a demo account.</p><button class="button" data-open="join">Unlock course</button></article>
+    <article class="course panel"><span class="tag">TECHNICAL SKILLS</span><div class="lock">🔒</div><h3>Candlesticks &amp; Price Action</h3><p>Understand candle structure, support, resistance and common chart patterns.</p><button class="button" data-open="join">Unlock course</button></article>
+    <article class="course panel"><span class="tag">RISK CONTROL</span><div class="lock">🔒</div><h3>Risk Management</h3><p>Learn position sizing, trading limits, journaling and ways to manage risk.</p><button class="button" data-open="join">Unlock course</button></article>
+  </div>
+</section>
+
+<section class="section" id="signals">
+  <div class="section-heading"><div><p class="eyebrow">MARKET ROOM</p><h2>Trading signals</h2></div><span class="tag">MEMBERS AREA</span></div>
+  <div class="panel feature"><div><h3>Learn the reasoning, not just the entry</h3><p>Members can use this area for educational market notes, chart observations and practice ideas. No signal guarantees a result.</p></div><button class="button" data-open="login">Member login</button></div>
+</section>
+
+<section class="section" id="membership">
+  <p class="eyebrow">JOIN THE COMMUNITY</p><h2>Membership</h2>
+  <div class="panel membership">
+    <div><h3>Bruno Elite Community</h3><p>Get access to the learning community, course updates and member resources.</p><ul><li>Structured learning pathway</li><li>Course and resource updates</li><li>Community learning space</li></ul></div>
+    <div class="join-side"><p class="price">Join the academy</p><p class="muted">Contact the site owner for membership details and current fees.</p><button class="button primary" data-open="join">Request to join</button></div>
+  </div>
+</section>
+</main>
+
+<footer><a class="brand" href="#home">♛ BRUNO ELITE <b>BINARY TRADING</b></a><p>Education first. Risk awareness always.</p><small>Trading involves risk. Educational content only; not investment advice or a promise of returns.</small></footer>
+
+<div class="modal-backdrop" id="modal" hidden>
+  <section class="modal panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" id="closeModal" aria-label="Close">×</button>
+    <p class="eyebrow">BRUNO ELITE TRADER</p><h2 id="modalTitle">Member login</h2>
+    <p id="modalIntro" class="muted">This is a front-end preview. Connect a secure membership service before accepting real accounts.</p>
+    <form id="memberForm">
+      <label for="fullName" id="nameLabel" hidden>Full name</label><input id="fullName" name="fullName" placeholder="Full name" autocomplete="name" hidden>
+      <label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com" required autocomplete="email">
+      <label for="password">Password</label><input id="password" name="password" type="password" placeholder="Password" required autocomplete="current-password">
+      <button class="button primary full" type="submit" id="submitButton">Login</button>
+    </form>
+    <p class="form-message" id="formMessage" aria-live="polite"></p>
+    <button class="text-button" id="switchMode">New here? Request to join</button>
+  </section>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
